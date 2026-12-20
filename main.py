@@ -1,4 +1,4 @@
-"""Write one resigned houseplant line to /output/entry.txt."""
+"""Write one resigned houseplant line, in the plant's own voice, to /output/entry.txt."""
 
 import os
 
@@ -9,9 +9,10 @@ LINE = (
 
 
 def main() -> None:
+    # Resigned, not pleading: the plant has stopped chasing the light.
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(LINE + "\n")
+    with open("/output/entry.txt", "w", encoding="utf-8") as output_file:
+        output_file.write(LINE + "\n")
 
 
 if __name__ == "__main__":
